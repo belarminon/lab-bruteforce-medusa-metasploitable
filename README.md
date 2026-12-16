@@ -23,6 +23,7 @@ lab-bruteforce-medusa-metasploitable/
 │   └── parse_enum.py
 └── images/
     ├── 01_host_only_network.png
+    ├── 01_1_metasploitable2.png
     ├── 02_medusa_ftp.png
     └── 03_dvwa_login_test.png
 ```
