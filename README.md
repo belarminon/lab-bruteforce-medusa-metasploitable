@@ -66,7 +66,7 @@ Gerencia o mesmo escopo persistido em [config/targets.json](config/targets.json)
 Na primeira execução, informe `--ip` e `--ports` para salvar em [config/targets.json](config/targets.json):
 
 ```bash
-./scripts/recon_check.sh `--ip` 192.168.56.101 --ports 21,80,139,445
+./scripts/recon_check.sh --ip 192.168.56.101 --ports 21,80,139,445
 python3 scripts/parse_enum.py --ip 192.168.56.101 --ports 21,80,139,445
 ```
 
